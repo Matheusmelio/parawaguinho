@@ -1,0 +1,75 @@
+{
+  "clientes": [
+    null,
+    {
+      "cpf": "999.999.999-99",
+      "nome": "Matheus Oliveira",
+      "score": 750,
+      "status": "EM DIA",
+      "limite": 20000
+    },
+    {
+      "cpf": "999.999.999-99",
+      "nome": "Matheus Oliveira",
+      "score": 750,
+      "status": "EM DIA",
+      "limite": 20000
+    },
+    {
+      "cpf": "999.999.999-99",
+      "nome": "Matheus Oliveira",
+      "score": 750,
+      "status": "EM DIA",
+      "limite": 20000
+    },
+    {
+      "cpf": "999.999.999-99",
+      "nome": "Matheus Oliveira",
+      "score": 750,
+      "status": "EM DIA",
+      "limite": 20000
+    },
+    {
+      "cpf": "999.999.999-99",
+      "nome": "Matheus Oliveira",
+      "score": 750,
+      "status": "EM DIA",
+      "limite": 20000
+    },
+    {
+      "cpf": "999.999.999-99",
+      "nome": "Matheus Oliveira",
+      "score": 750,
+      "status": "EM DIA",
+      "limite": 20000
+    },
+    {
+      "cpf": "999.999.999-99",
+      "nome": "Matheus Oliveira",
+      "score": 750,
+      "status": "EM DIA",
+      "limite": 20000
+    },
+    {
+      "cpf": "999.999.999-99",
+      "nome": "Matheus Oliveira",
+      "score": 750,
+      "status": "EM DIA",
+      "limite": 20000
+    },
+    {
+      "cpf": "999.999.999-99",
+      "nome": "luiza otaria",
+      "score": 750,
+      "status": "EM DIA",
+      "limite": 20000
+    },
+    {
+      "cpf": "999.999.999-99",
+      "nome": "luiza otaria",
+      "score": 750,
+      "status": "EM DIA",
+      "limite": 20000
+    }
+  ]
+}
